@@ -1,0 +1,22 @@
+Tenho um projeto Python já pronto na minha pasta do OneDrive chamada "Nova pasta (15)".
+O projeto se chama Screen AI: ao pressionar Scroll Lock, ele captura a tela silenciosamente,
+envia para o Gemini e a resposta chega no meu Telegram (@printprojeto_bot).
+Não aparece nada na tela — sem janela, sem ícone, sem nada.
+
+Preciso que você:
+
+1. Verifique se o Python está instalado neste computador.
+2. Localize a pasta do projeto no OneDrive (procure "Nova pasta (15)" na área de trabalho ou no Explorer).
+3. Execute o arquivo "instalar.bat" para instalar as dependências.
+4. Execute o arquivo "executar.bat" para iniciar o processo em background.
+5. Confirme que o processo "pythonw.exe" está rodando no Gerenciador de Tarefas.
+6. Faça um teste: pressione Scroll Lock e verifique se a resposta chegou no Telegram.
+
+Arquivos do projeto:
+- screen_ai.py      → script principal (roda invisível)
+- config.json       → chaves e configurações já preenchidas
+- requirements.txt  → dependências Python
+- instalar.bat      → instala tudo
+- executar.bat      → inicia o processo
+
+Se der algum erro, me mostre a mensagem e resolvo.
